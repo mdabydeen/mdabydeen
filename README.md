@@ -1,5 +1,7 @@
 # Mike Dabydeen
 
+[![CoderCard for @Mike Dabydeen](https://coderlegion.com/codercard/Mike+Dabydeen.svg)](https://coderlegion.com/user/Mike+Dabydeen?ref=646&utm_source=codercard&utm_medium=embed)
+
 I lead software teams and teach systems design. My work spans enterprise logistics APIs at Purolator Digital Lab, creator IP protection at UREEQA, and teaching at Sheridan and Conestoga.
 
 I write about API behaviour, engineering decisions, and how teams review and operate automated work. The examples I publish distinguish a proposed design from an implemented control and a test result from a production outcome.
