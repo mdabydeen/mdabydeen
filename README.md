@@ -29,3 +29,13 @@ These are public engineering projects. Their documentation describes the impleme
 ## Writing and conversation
 
 Read my [technical writing on DEV](https://dev.to/_firelinks), find me on [LinkedIn](https://www.linkedin.com/in/mdabydeen/), or follow shorter notes on [X](https://x.com/_firelinks). My [website](https://michaeldabydeen.com) collects my writing and background.
+
+## Contribution activity
+
+<!-- CONTRIBUTION-STATS:START -->
+| This year | Current streak | Longest streak |
+| --- | --- | --- |
+| 3,023 | 14 days | 33 days |
+
+Contributions and streaks from the [contribution graph](https://github.com/mdabydeen?tab=overview), refreshed by the [contribution-stats workflow](.github/workflows/contribution-stats.yml) on a daily schedule.
+<!-- CONTRIBUTION-STATS:END -->
